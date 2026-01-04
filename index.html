@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fire Emergency Response System | Balaiyasa Yogyakarta</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; background: #f4f6f8;}
+    header {background: #b71c1c; color: white; padding: 16px;}
+    nav {background: #d32f2f; padding: 10px;}
+    nav a {color: white; margin-right: 15px; text-decoration: none; font-weight: bold;}
+    .container {padding: 20px;}
+    .card {background: white; padding: 16px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-bottom: 20px;}
+    h2 {color: #b71c1c;}
+    .status-safe {color: green; font-weight: bold;}
+    .status-alert {color: orange; font-weight: bold;}
+    .status-danger {color: red; font-weight: bold;}
+    footer {background: #333; color: white; text-align: center; padding: 10px;}
+    button {background: #b71c1c; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer;}
+    button:hover {background: #8e0000;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Fire Emergency Response System (FERS)</h1>
+  <p>Balaiyasa Yogyakarta</p>
+</header>
+
+<nav>
+  <a href="#dashboard">Dashboard</a>
+  <a href="#peta">Peta Evakuasi</a>
+  <a href="#sop">SOP Kebakaran</a>
+  <a href="#kontak">Kontak Darurat</a>
+</nav>
+
+<div class="container">
+
+  <section id="dashboard" class="card">
+    <h2>Status Darurat</h2>
+    <p>Status Saat Ini: <span class="status-safe">AMAN</span></p>
+    <p>Zona Terpantau: Area Produksi, Gudang, Kantor</p>
+    <button>Aktifkan Mode Darurat</button>
+  </section>
+
+  <section id="peta" class="card">
+    <h2>Peta Evakuasi Digital</h2>
+    <p>Menampilkan jalur evakuasi, titik kumpul, APAR, dan hydrant.</p>
+    <ul>
+      <li>🧯 APAR Area Produksi</li>
+      <li>🚪 Jalur Evakuasi Utama</li>
+      <li>📍 Titik Kumpul Utara</li>
+    </ul>
+    <p><i>(Prototype – peta interaktif dapat dikembangkan)</i></p>
+  </section>
+
+  <section id="sop" class="card">
+    <h2>SOP Tanggap Darurat Kebakaran</h2>
+    <ol>
+      <li>Tekan alarm kebakaran terdekat</li>
+      <li>Gunakan APAR bila api masih kecil</li>
+      <li>Ikuti jalur evakuasi terdekat</li>
+      <li>Menuju titik kumpul dan lakukan absensi</li>
+    </ol>
+  </section>
+
+  <section id="kontak" class="card">
+    <h2>Kontak Darurat</h2>
+    <p>🔥 Tim Tanggap Darurat Balaiyasa: <b>0812-XXXX-XXXX</b></p>
+    <p>🚒 Damkar Yogyakarta: <b>113</b></p>
+    <p>🚑 Ambulans: <b>119</b></p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Sistem K3 – Balaiyasa Yogyakarta</p>
+</footer>
+
+</body>
+</html>
